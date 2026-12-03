@@ -1,0 +1,25 @@
+# Python caches and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environments and configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated output, except the PDF linked from the README
+/output/*
+!/output/pdf/
+/output/pdf/*
+!/output/pdf/洛伦兹boost后的双球与时间基矩阵.pdf
